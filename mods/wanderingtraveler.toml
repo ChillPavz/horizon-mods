@@ -30,6 +30,10 @@ A biome or dimension without artwork is announced in plain text, with its name i
 - When you cross several borders quickly, you see the first title and then the one for the place you ended up in.
 - Underground, a biome that also exists at the surface is not announced until you climb out. Cave biomes are.
 
+## Multiplayer
+
+The mod runs on your client only. Some servers may not allow it, or their anticheat may flag it, so check the server's rules before you use it there.
+
 ## Settings
 
 The 27 settings are in **Options > Mods > Wandering Traveler > Config**. They cover the size and position of titles, the colors of plain text, the timing, and when a title is shown or skipped. A change applies at once.
