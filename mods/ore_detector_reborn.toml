@@ -79,7 +79,7 @@ version = "0.1.0"
 published = "2026-12-30"
 game = "26.4.1"
 file = "ore_detector_reborn-0.1.0.hmod"
-sha256 = "ae5ad1772de6a231356114f17957d9def364be04c67499c2be19469f83aa2823"
+sha256 = "ccf68f13ac37b805cc491f4ac0b46b91729863314fda7f7c639700fe1e343136"
 changelog = """
 The first release for Horizon.
 
